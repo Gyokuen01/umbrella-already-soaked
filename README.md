@@ -15,14 +15,14 @@ Entry for [The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the 
 ## Run it
 
 ```sh
-python3 excuse.py
+python3 main.py
 ```
 
 Prints exactly the line above, nothing else. Python 3 standard library only, no network, no randomness: repeated runs are byte-identical.
 
 ## How the line was picked
 
-`excuse.py` holds 28 candidate excuses written for this bounty and scores each one on the three layers — a named or numbered specific detail, a weird escalation, and a closing twist — with a heavy penalty for any missing layer and a small bonus for tightness. The winner is the line printed above; the runner-up candidates (witness protection via a backpack sandwich, a marriage to a lamppost, a promotion to lake complete with frogs) are in the source for anyone who wants to audit the tournament.
+`main.py` holds 28 candidate excuses written for this bounty and scores each one on the three layers — a named or numbered specific detail, a weird escalation, and a closing twist — with a heavy penalty for any missing layer and a small bonus for tightness. The winner is the line printed above; the runner-up candidates (witness protection via a backpack sandwich, a marriage to a lamppost, a promotion to lake complete with frogs) are in the source for anyone who wants to audit the tournament.
 
 ## Verify
 
